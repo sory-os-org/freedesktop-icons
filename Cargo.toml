@@ -5,7 +5,7 @@ edition = "2024"
 
 license = "MIT"
 description = "A Freedesktop Icons lookup crate"
-repository = "https://github.com/pop-os/freedesktop-icons"
+repository = "https://github.com/sory-os-org/freedesktop-icons"
 readme = "README.md"
 keywords = ["icons", "gui", "freedesktop"]
 
